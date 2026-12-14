@@ -203,3 +203,5 @@
 {"anchored_at": "2026-12-12T03:30:05.806565+00:00", "asset": "ZEC", "chain_length": 182, "row_hash": "942f599fa9e1a070747c4af5120be63cab695151d264cfc9ca32033be28c907b", "seq": 182}
 {"anchored_at": "2026-12-13T03:30:19.934931+00:00", "asset": "BTC", "chain_length": 2845, "row_hash": "b570af37d04894059968e1884eb5a4ac28651e19c8b0d720e582cd9a05286482", "seq": 2845}
 {"anchored_at": "2026-12-13T03:30:19.934931+00:00", "asset": "ZEC", "chain_length": 182, "row_hash": "942f599fa9e1a070747c4af5120be63cab695151d264cfc9ca32033be28c907b", "seq": 182}
+{"anchored_at": "2026-12-14T03:30:12.107329+00:00", "asset": "BTC", "chain_length": 2847, "row_hash": "a232cf3a25c30552aecb207076729ca578fe27bc53c0fc7a9d9c83eb1157beab", "seq": 2847}
+{"anchored_at": "2026-12-14T03:30:12.107329+00:00", "asset": "ZEC", "chain_length": 195, "row_hash": "7ae4d1dd50787ab2540c1fe15d0b278097eaf663f6c2b9956cfed9b951c911a4", "seq": 195}
